@@ -31,7 +31,7 @@
 | Founding Engineering Intern | Cueron |
 
 ## Benchmarks & Research
-- [C2A Bench](https://c2abench.com/): Can an AI agent learn and adapt to changing business context to resolve customer issues?
+- [C2A Bench](https://c2abench.com/) | [Paper](https://arxiv.org/abs/2611.40555): Can an AI agent learn and adapt to changing business context to resolve customer issues?
 
 ## Cherry Picked Projects
 
