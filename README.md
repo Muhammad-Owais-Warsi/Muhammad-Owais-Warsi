@@ -32,7 +32,7 @@
 
 ## Benchmarks & Research
 - [C2A Bench](https://c2abench.com/) | [Paper](https://arxiv.org/abs/2611.40555): Can an AI agent learn and adapt to changing business context to resolve customer issues?
-
+- [How do LLMs behave under time pressure?](https://newmeasure.ai/research/time-pressure): Does telling a coding model it has 15 seconds or 2 hours change how it works?
 ## Cherry Picked Projects
 
 * [ttfx-js](https://github.com/Muhammad-Owais-Warsi/ttfx-js): Lightweight JavaScript toolkit for terminal text effects.
